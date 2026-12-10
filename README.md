@@ -1,4 +1,4 @@
-[![Build Status](https://github.com/algo-hhu/fair-kmeans/actions/workflows/mypy-flake-test.yml/badge.svg)](https://github.com/algo-hhu/fair-kmeans/actions)
+[![Build Status](https://github.com/algo-hhu/k-center/actions/workflows/mypy-flake-test.yml/badge.svg)](https://github.com/algo-hhu/k-center/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Supported Python version](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/release/python-3110/)
 [![Stable Version](https://img.shields.io/pypi/v/k-center?label=stable)](https://pypi.org/project/k-center/)
